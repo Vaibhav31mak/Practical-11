@@ -1,0 +1,14 @@
+﻿@model Practical_11.Models.User
+
+<tr>
+    <td>@Model.Name</td>
+    <td>@Model.DateOfBirth.ToString("dd MMM yyyy")</td>
+    <td>@Model.Address</td>
+    <td>@Model.Email</td>
+    <td>@Model.PhoneNumber</td>
+    <td>
+        @Html.ActionLink("Edit", "Edit", new { id = Model.Id }, new { @class = "btn btn-sm btn-warning me-1" })
+        @Html.ActionLink("Details", "Details", new { id = Model.Id }, new { @class = "btn btn-sm btn-info me-1" })
+        @Html.ActionLink("Delete", "Delete", new { id = Model.Id }, new { @class = "btn btn-sm btn-danger" })
+    </td>
+</tr>
