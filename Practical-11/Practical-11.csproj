@@ -121,6 +121,7 @@
     <Compile Include="App_Start\FilterConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
     <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\PartialUserController.cs" />
     <Compile Include="Controllers\UserController.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
@@ -188,6 +189,14 @@
     <Content Include="Views\User\Create.cshtml" />
     <Content Include="Views\User\Edit.cshtml" />
     <Content Include="Views\User\Delete.cshtml" />
+    <Content Include="Views\PartialUser\Index.cshtml" />
+    <Content Include="Views\PartialUser\_PartialUserDetails.cshtml" />
+    <Content Include="Views\PartialUser\Edit.cshtml" />
+    <Content Include="Views\PartialUser\_PartialUserForm.cshtml" />
+    <Content Include="Views\PartialUser\Create.cshtml" />
+    <Content Include="Views\PartialUser\Details.cshtml" />
+    <Content Include="Views\PartialUser\Delete.cshtml" />
+    <Content Include="Views\PartialUser\_PartialUserExpandedDetails.cshtml" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="App_Data\" />

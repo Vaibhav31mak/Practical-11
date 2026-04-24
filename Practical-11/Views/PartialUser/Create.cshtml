@@ -1,0 +1,25 @@
+﻿@model Practical_11.Models.User
+
+@{
+    ViewBag.Title = "Create User";
+}
+
+<div class="container mt-4">
+
+
+    <h4 class="mb-4">Create User</h4>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        @Html.Partial("_PartialUserForm", Model)
+
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-success">Create</button>
+            @Html.ActionLink("Cancel", "Index", null, new { @class = "btn btn-secondary" })
+        </div>
+    }
+
+
+</div>
